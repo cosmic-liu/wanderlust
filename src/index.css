@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.loli.net/css2?family=Cabinet+Grotesk:wght@400;500;600;700;800&family=Geist:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-display: 'Cabinet Grotesk', sans-serif;
+  --font-body: 'Geist', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-accent: #0d7a5f;
+  --color-accent-light: #10b981;
+  --color-accent-dark: #065f46;
+  --color-paper: #fafaf8;
+  --color-ink: #1a1a18;
+  --color-muted: #6b6b65;
+  --color-border: #e5e5e0;
+}
